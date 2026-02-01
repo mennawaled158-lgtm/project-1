@@ -1,0 +1,195 @@
+/* ===== General Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  color: #333;
+  background-color: #fff;
+}
+
+/* ===== Header Section ===== */
+.hero {
+  background: url('headerbg.png') center/cover no-repeat;
+  height: 100vh;
+  position: relative;
+}
+
+.hero .overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 60px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero .btn {
+  padding: 12px 30px;
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.hero .btn:hover {
+  background-color: white;
+  color: #333;
+}
+
+/* ===== Intro Section ===== */
+.intro {
+  background-color: #f7f9fb;
+  text-align: center;
+  padding: 80px 100px;
+}
+
+.intro h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.intro p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* ===== Features Section ===== */
+.features {
+  background-color: #fff;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.features .container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.feature-box {
+  max-width: 250px;
+}
+
+.feature-box .icon {
+  background-color: #00a8ff;
+  color: white;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  margin: 0 auto 20px;
+  font-size: 28px;
+}
+
+.feature-box h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.feature-box p {
+  color: #666;
+  font-size: 15px;
+}
+
+/* ===== Portfolio Section ===== */
+.portfolio {
+  background-color: #f0f6fb;
+  text-align: center;
+  padding: 80px 0;
+}
+
+.portfolio h3 {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.portfolio p {
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.portfolio-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.portfolio-gallery img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* ===== Contact Section ===== */
+.contact {
+  background-color: #24324a;
+  color: white;
+  text-align: center;
+  padding: 80px 0;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.contact input,
+.contact textarea {
+  width: 300px;
+  padding: 12px;
+  border: none;
+  border-radius: 4px;
+  outline: none;
+}
+
+.contact button {
+  background-color: #00a8ff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact button:hover {
+  background-color: #0086cc;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #1b2638;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+}
